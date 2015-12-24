@@ -1,0 +1,11 @@
+* В ReleaseGenerators\sect_Core.nsh добавить имена .pas и .pcu-файлов в двух местах. Например, при добавлении Core.pas:
+<source lang="Delphi">
+    File ..\bin\Lib\Core.pcu
+    ${AddFile} "Core.pcu"
+
+    File ..\bin\Lib\Core.pas
+    ${AddFile} "Core.pas"
+
+</source>
+
+* В ReleaseGenerators\RebuildStandartModules.pas, ReleaseGenerators\PABCRtl\PABCRtl.pas, ReleaseGenerators\PABCRtl\PABCRtl32.pas в uses добавить имя стандартного модуля

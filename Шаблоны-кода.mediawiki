@@ -19,30 +19,37 @@
  for |:= to do
 
 * fb
+<pre>
  for |:= to do
  begin
    
  end;
+</pre>
 
 * fore
  foreach |:  in  do
 
 * foreb
+<pre>
  foreach |:  in  do
  begin
    
  end;
+</pre>
 
 * if
  if | then
 
 * ifb
+<pre>
  if | then
  begin
   
  end;
+</pre>
 
 * ifeb
+<pre>
  if | then
  begin
  
@@ -51,6 +58,7 @@
  begin
  
  end;
+</pre>
 
 * c
  case | of
@@ -66,10 +74,12 @@
  while | do
 
 * wb
+<pre>
  while | do
  begin
  
  end;
+</pre>
 
 * r
  repeat
@@ -77,26 +87,32 @@
  until ;
 
 * p
+<pre>
  procedure |();
  begin
  
  end;
+</pre>
 
 * fu
+<pre>
  function |(): ;
  begin
  
  end;
+</pre>
 
 * a
  array[1..|] of ;
 
 * t
+<pre>
  try
    |
  except
  
  end;
+</pre>
 
 * tryo
  try
@@ -106,27 +122,34 @@
  end;
 
 * tryf
+<pre>
  try
    |
  finally
  
  end;
+</pre>
 
 * prog
+<pre>
  program <filename>;
  
  begin
    |
  end.
+</pre>
 
 * l
+<pre>
  library <filename>;
  
  begin
    |
  end.
+</pre>
 
 * u
+<pre>
  unit <filename>;
  
  interface
@@ -136,15 +159,19 @@
  begin
  
  end.
+</pre>
 
 * gr
+<pre>
  uses GraphABC;
  
  begin
    |
  end.
+</pre>
 
 * wf
+<pre>
  #reference 'System.Windows.Forms.dll'
  #reference 'System.Drawing.dll'
  
@@ -153,6 +180,7 @@
  begin
    |Application.Run(new Form);
  end.
+</pre>
 
 * ref
  reference '|'

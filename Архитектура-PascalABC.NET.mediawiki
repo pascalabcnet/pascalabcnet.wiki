@@ -1,4 +1,4 @@
-'''PascalABC.NET''' реализован на платформе .NET. Разработка ведется на языке C# в Visual Studio 2015.
+'''PascalABC.NET''' реализован на платформе .NET. Разработка ведется на языке C#
 
 ==Краткое описание библиотек и папок PascalABC.NET==
 * '''PascalABCNET.exe''' (проект VisualPascalABCNET) визуальная среда PascalABC.NET, отладчик, дизайнер форм
